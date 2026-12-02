@@ -1,2 +1,2 @@
 # AI-Powered-Interview-Simulator
-interview questions, answers and practical examples
+AI-powered mock interview platform with voice recording and AI feedback
